@@ -1,0 +1,10 @@
+2026-12-01 08:15:00 - INFO: Server started successfully on port 8080.
+2026-12-01 08:16:22 - INFO: User 'amirreza' logged in.
+2026-12-01 08:17:05 - WARNING: High memory usage detected (85%).
+2026-12-01 08:20:10 - ERROR: Database connection timeout. Retrying...
+2026-12-01 08:20:15 - INFO: Database connected successfully.
+2026-12-01 08:22:45 - INFO: User 'sara' uploaded a profile picture.
+2026-12-01 08:25:00 - ERROR: File not found: /images/avatar.png
+2026-12-01 08:30:11 - WARNING: API rate limit reached for user 'reza'.
+2026-12-01 08:35:50 - INFO: Cache cleared successfully.
+2026-12-01 08:40:00 - ERROR: Unauthorized access attempt blocked.
